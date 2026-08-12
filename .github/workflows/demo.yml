@@ -14,7 +14,7 @@ on:
       # 'feat/**' e.g. feat/new or feat/new/buttong
 
 jobs:
-  #job name - test
+  #job
   test:
     runs-on: ubuntu-latest
     steps:
