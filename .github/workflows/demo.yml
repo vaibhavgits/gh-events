@@ -1,12 +1,20 @@
 name: Deploy Project
 on: 
+  # activity type
   pull_request:
     types:
       - opened
   workflow_dispatch:
+  #filters
+  #to target push on specific branch
+  push:
+    branches:
+      - dev
+      # 'dev-*' - Use this to target all branches starting with dev, e.g. dev-new, dev-this-is-new
+      # 'feat/**' e.g. feat/new or feat/new/buttong
 
 jobs:
-  #job1
+  #job
   test:
     runs-on: ubuntu-latest
     steps:
