@@ -11,10 +11,10 @@ on:
     branches:
       - dev
       # 'dev-*' - Use this to target all branches starting with dev, e.g. dev-new, dev-this-is-new
-      # 'feat/**' e.g. feat/new or feat/new/button
+      # 'feat/**' e.g. feat/new or feat/new/buttong
 
 jobs:
-  #job1
+  #job name - test
   test:
     runs-on: ubuntu-latest
     steps:
